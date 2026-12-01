@@ -37,6 +37,7 @@
 | [0389-find-the-difference](https://github.com/balramrawatx/DSA/tree/master/0389-find-the-difference) |
 | [1768-merge-strings-alternately](https://github.com/balramrawatx/DSA/tree/master/1768-merge-strings-alternately) |
 | [2125-number-of-laser-beams-in-a-bank](https://github.com/balramrawatx/DSA/tree/master/2125-number-of-laser-beams-in-a-bank) |
+| [3110-score-of-a-string](https://github.com/balramrawatx/DSA/tree/master/3110-score-of-a-string) |
 ## Matrix
 |  |
 | ------- |
