@@ -25,6 +25,7 @@
 ## Array
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/balramrawatx/DSA/tree/master/0001-two-sum) |
 | [0128-longest-consecutive-sequence](https://github.com/balramrawatx/DSA/tree/master/0128-longest-consecutive-sequence) |
 | [0283-move-zeroes](https://github.com/balramrawatx/DSA/tree/master/0283-move-zeroes) |
 | [2125-number-of-laser-beams-in-a-bank](https://github.com/balramrawatx/DSA/tree/master/2125-number-of-laser-beams-in-a-bank) |
@@ -45,6 +46,7 @@
 ## Hash Table
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/balramrawatx/DSA/tree/master/0001-two-sum) |
 | [0128-longest-consecutive-sequence](https://github.com/balramrawatx/DSA/tree/master/0128-longest-consecutive-sequence) |
 | [0242-valid-anagram](https://github.com/balramrawatx/DSA/tree/master/0242-valid-anagram) |
 | [0389-find-the-difference](https://github.com/balramrawatx/DSA/tree/master/0389-find-the-difference) |
