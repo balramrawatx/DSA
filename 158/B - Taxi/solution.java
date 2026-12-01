@@ -22,6 +22,7 @@ public class Main {
                 else if(a==3) c3++;
                 else if(a==4) c4++;
             }
+            
             taxi += c4;
             
             taxi += c3;
