@@ -4,7 +4,7 @@ class Solution {
         int ans = 0;
         for(int i =1; i<=n; i++){
             if(n%i==0){
-                ans += nums[i-1]*nums[i-1];
+                ans +=Math.pow(nums[i-1], 2);
             }
         }
         return ans;
