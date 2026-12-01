@@ -46,6 +46,7 @@
 |  |
 | ------- |
 | [2413-smallest-even-multiple](https://github.com/balramrawatx/DSA/tree/master/2413-smallest-even-multiple) |
+| [2469-convert-the-temperature](https://github.com/balramrawatx/DSA/tree/master/2469-convert-the-temperature) |
 ## Number Theory
 |  |
 | ------- |
