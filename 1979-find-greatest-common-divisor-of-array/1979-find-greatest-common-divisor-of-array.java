@@ -1,7 +1,7 @@
 class Solution {
     public int gcd(int x, int y){
         if(y == 0){
-            return Math.abs(x);
+            return x;
         }
         return gcd(y, x%y);
     }
