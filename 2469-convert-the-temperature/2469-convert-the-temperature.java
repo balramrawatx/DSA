@@ -1,11 +1,8 @@
 class Solution {
     public double[] convertTemperature(double celsius) {
-        double Fahrenheit = celsius * 1.80 + 32.00;
-        double Kelvin = celsius + 273.15;
-        double[] ans = {Kelvin, Fahrenheit};
-        // ans[0] = Kelvin;
-        // ans[1] = Fahrenheit;
-        return ans;
-
+        double[] a = new double[2];
+        a[0] = celsius + 273.15;
+        a[1] = celsius * 1.80 + 32.00;
+        return a;
     }
 }
