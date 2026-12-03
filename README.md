@@ -9,6 +9,7 @@
 ## Math
 |  |
 | ------- |
+| [0415-add-strings](https://github.com/balramrawatx/DSA/tree/master/0415-add-strings) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/balramrawatx/DSA/tree/master/1979-find-greatest-common-divisor-of-array) |
 ## Number Theory
 |  |
@@ -22,4 +23,12 @@
 |  |
 | ------- |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/balramrawatx/DSA/tree/master/1979-find-greatest-common-divisor-of-array) |
+## String
+|  |
+| ------- |
+| [0415-add-strings](https://github.com/balramrawatx/DSA/tree/master/0415-add-strings) |
+## Simulation
+|  |
+| ------- |
+| [0415-add-strings](https://github.com/balramrawatx/DSA/tree/master/0415-add-strings) |
 <!---LeetCode Topics End-->
