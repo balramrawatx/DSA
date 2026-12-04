@@ -26,9 +26,14 @@
 ## String
 |  |
 | ------- |
+| [0125-valid-palindrome](https://github.com/balramrawatx/DSA/tree/master/0125-valid-palindrome) |
 | [0415-add-strings](https://github.com/balramrawatx/DSA/tree/master/0415-add-strings) |
 ## Simulation
 |  |
 | ------- |
 | [0415-add-strings](https://github.com/balramrawatx/DSA/tree/master/0415-add-strings) |
+## Two Pointers
+|  |
+| ------- |
+| [0125-valid-palindrome](https://github.com/balramrawatx/DSA/tree/master/0125-valid-palindrome) |
 <!---LeetCode Topics End-->
