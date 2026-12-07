@@ -5,6 +5,7 @@
 ## Array
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/balramrawatx/DSA/tree/master/0169-majority-element) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/balramrawatx/DSA/tree/master/1979-find-greatest-common-divisor-of-array) |
 ## Math
 |  |
@@ -36,4 +37,24 @@
 |  |
 | ------- |
 | [0125-valid-palindrome](https://github.com/balramrawatx/DSA/tree/master/0125-valid-palindrome) |
+## Hash Table
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/balramrawatx/DSA/tree/master/0169-majority-element) |
+## Divide and Conquer
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/balramrawatx/DSA/tree/master/0169-majority-element) |
+## Sorting
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/balramrawatx/DSA/tree/master/0169-majority-element) |
+## Counting
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/balramrawatx/DSA/tree/master/0169-majority-element) |
+## Boyer–Moore Majority Vote Algorithm
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/balramrawatx/DSA/tree/master/0169-majority-element) |
 <!---LeetCode Topics End-->
