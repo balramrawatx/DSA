@@ -7,6 +7,7 @@
 | ------- |
 | [0169-majority-element](https://github.com/balramrawatx/DSA/tree/master/0169-majority-element) |
 | [0189-rotate-array](https://github.com/balramrawatx/DSA/tree/master/0189-rotate-array) |
+| [0704-binary-search](https://github.com/balramrawatx/DSA/tree/master/0704-binary-search) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/balramrawatx/DSA/tree/master/1979-find-greatest-common-divisor-of-array) |
 ## Math
 |  |
@@ -60,4 +61,8 @@
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/balramrawatx/DSA/tree/master/0169-majority-element) |
+## Binary Search
+|  |
+| ------- |
+| [0704-binary-search](https://github.com/balramrawatx/DSA/tree/master/0704-binary-search) |
 <!---LeetCode Topics End-->
