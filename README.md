@@ -33,6 +33,7 @@
 | ------- |
 | [0125-valid-palindrome](https://github.com/balramrawatx/DSA/tree/master/0125-valid-palindrome) |
 | [0415-add-strings](https://github.com/balramrawatx/DSA/tree/master/0415-add-strings) |
+| [1844-replace-all-digits-with-characters](https://github.com/balramrawatx/DSA/tree/master/1844-replace-all-digits-with-characters) |
 ## Simulation
 |  |
 | ------- |
