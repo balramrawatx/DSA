@@ -10,6 +10,7 @@
 | [0169-majority-element](https://github.com/balramrawatx/DSA/tree/master/0169-majority-element) |
 | [0189-rotate-array](https://github.com/balramrawatx/DSA/tree/master/0189-rotate-array) |
 | [0704-binary-search](https://github.com/balramrawatx/DSA/tree/master/0704-binary-search) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/balramrawatx/DSA/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/balramrawatx/DSA/tree/master/1979-find-greatest-common-divisor-of-array) |
 ## Math
 |  |
@@ -35,6 +36,7 @@
 | [0125-valid-palindrome](https://github.com/balramrawatx/DSA/tree/master/0125-valid-palindrome) |
 | [0415-add-strings](https://github.com/balramrawatx/DSA/tree/master/0415-add-strings) |
 | [1844-replace-all-digits-with-characters](https://github.com/balramrawatx/DSA/tree/master/1844-replace-all-digits-with-characters) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/balramrawatx/DSA/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 ## Simulation
 |  |
 | ------- |
@@ -45,6 +47,7 @@
 | [0015-3sum](https://github.com/balramrawatx/DSA/tree/master/0015-3sum) |
 | [0125-valid-palindrome](https://github.com/balramrawatx/DSA/tree/master/0125-valid-palindrome) |
 | [0189-rotate-array](https://github.com/balramrawatx/DSA/tree/master/0189-rotate-array) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/balramrawatx/DSA/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 ## Hash Table
 |  |
 | ------- |
