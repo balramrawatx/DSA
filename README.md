@@ -12,6 +12,7 @@
 | [0704-binary-search](https://github.com/balramrawatx/DSA/tree/master/0704-binary-search) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/balramrawatx/DSA/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/balramrawatx/DSA/tree/master/1979-find-greatest-common-divisor-of-array) |
+| [2104-sum-of-subarray-ranges](https://github.com/balramrawatx/DSA/tree/master/2104-sum-of-subarray-ranges) |
 ## Math
 |  |
 | ------- |
@@ -74,4 +75,12 @@
 | ------- |
 | [0035-search-insert-position](https://github.com/balramrawatx/DSA/tree/master/0035-search-insert-position) |
 | [0704-binary-search](https://github.com/balramrawatx/DSA/tree/master/0704-binary-search) |
+## Stack
+|  |
+| ------- |
+| [2104-sum-of-subarray-ranges](https://github.com/balramrawatx/DSA/tree/master/2104-sum-of-subarray-ranges) |
+## Monotonic Stack
+|  |
+| ------- |
+| [2104-sum-of-subarray-ranges](https://github.com/balramrawatx/DSA/tree/master/2104-sum-of-subarray-ranges) |
 <!---LeetCode Topics End-->
