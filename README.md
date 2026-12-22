@@ -11,6 +11,7 @@
 | [0169-majority-element](https://github.com/balramrawatx/DSA/tree/master/0169-majority-element) |
 | [0189-rotate-array](https://github.com/balramrawatx/DSA/tree/master/0189-rotate-array) |
 | [0704-binary-search](https://github.com/balramrawatx/DSA/tree/master/0704-binary-search) |
+| [1512-number-of-good-pairs](https://github.com/balramrawatx/DSA/tree/master/1512-number-of-good-pairs) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/balramrawatx/DSA/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/balramrawatx/DSA/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [2104-sum-of-subarray-ranges](https://github.com/balramrawatx/DSA/tree/master/2104-sum-of-subarray-ranges) |
@@ -21,6 +22,7 @@
 | ------- |
 | [0189-rotate-array](https://github.com/balramrawatx/DSA/tree/master/0189-rotate-array) |
 | [0415-add-strings](https://github.com/balramrawatx/DSA/tree/master/0415-add-strings) |
+| [1512-number-of-good-pairs](https://github.com/balramrawatx/DSA/tree/master/1512-number-of-good-pairs) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/balramrawatx/DSA/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [3289-the-two-sneaky-numbers-of-digitville](https://github.com/balramrawatx/DSA/tree/master/3289-the-two-sneaky-numbers-of-digitville) |
 | [3300-minimum-element-after-replacement-with-digit-sum](https://github.com/balramrawatx/DSA/tree/master/3300-minimum-element-after-replacement-with-digit-sum) |
@@ -58,6 +60,7 @@
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/balramrawatx/DSA/tree/master/0169-majority-element) |
+| [1512-number-of-good-pairs](https://github.com/balramrawatx/DSA/tree/master/1512-number-of-good-pairs) |
 | [3289-the-two-sneaky-numbers-of-digitville](https://github.com/balramrawatx/DSA/tree/master/3289-the-two-sneaky-numbers-of-digitville) |
 ## Divide and Conquer
 |  |
@@ -72,6 +75,7 @@
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/balramrawatx/DSA/tree/master/0169-majority-element) |
+| [1512-number-of-good-pairs](https://github.com/balramrawatx/DSA/tree/master/1512-number-of-good-pairs) |
 ## Boyer–Moore Majority Vote Algorithm
 |  |
 | ------- |
