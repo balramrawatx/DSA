@@ -15,6 +15,7 @@
 | [1979-find-greatest-common-divisor-of-array](https://github.com/balramrawatx/DSA/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [2104-sum-of-subarray-ranges](https://github.com/balramrawatx/DSA/tree/master/2104-sum-of-subarray-ranges) |
 | [3289-the-two-sneaky-numbers-of-digitville](https://github.com/balramrawatx/DSA/tree/master/3289-the-two-sneaky-numbers-of-digitville) |
+| [3300-minimum-element-after-replacement-with-digit-sum](https://github.com/balramrawatx/DSA/tree/master/3300-minimum-element-after-replacement-with-digit-sum) |
 ## Math
 |  |
 | ------- |
@@ -22,6 +23,7 @@
 | [0415-add-strings](https://github.com/balramrawatx/DSA/tree/master/0415-add-strings) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/balramrawatx/DSA/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [3289-the-two-sneaky-numbers-of-digitville](https://github.com/balramrawatx/DSA/tree/master/3289-the-two-sneaky-numbers-of-digitville) |
+| [3300-minimum-element-after-replacement-with-digit-sum](https://github.com/balramrawatx/DSA/tree/master/3300-minimum-element-after-replacement-with-digit-sum) |
 ## Number Theory
 |  |
 | ------- |
