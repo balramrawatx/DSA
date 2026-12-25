@@ -16,6 +16,7 @@
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/balramrawatx/DSA/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/balramrawatx/DSA/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [2104-sum-of-subarray-ranges](https://github.com/balramrawatx/DSA/tree/master/2104-sum-of-subarray-ranges) |
+| [2942-find-words-containing-character](https://github.com/balramrawatx/DSA/tree/master/2942-find-words-containing-character) |
 | [3289-the-two-sneaky-numbers-of-digitville](https://github.com/balramrawatx/DSA/tree/master/3289-the-two-sneaky-numbers-of-digitville) |
 | [3300-minimum-element-after-replacement-with-digit-sum](https://github.com/balramrawatx/DSA/tree/master/3300-minimum-element-after-replacement-with-digit-sum) |
 ## Math
@@ -51,6 +52,7 @@
 | [1689-partitioning-into-minimum-number-of-deci-binary-numbers](https://github.com/balramrawatx/DSA/tree/master/1689-partitioning-into-minimum-number-of-deci-binary-numbers) |
 | [1844-replace-all-digits-with-characters](https://github.com/balramrawatx/DSA/tree/master/1844-replace-all-digits-with-characters) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/balramrawatx/DSA/tree/master/1961-check-if-string-is-a-prefix-of-array) |
+| [2942-find-words-containing-character](https://github.com/balramrawatx/DSA/tree/master/2942-find-words-containing-character) |
 ## Simulation
 |  |
 | ------- |
