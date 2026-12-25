@@ -19,6 +19,7 @@
 | [2942-find-words-containing-character](https://github.com/balramrawatx/DSA/tree/master/2942-find-words-containing-character) |
 | [3289-the-two-sneaky-numbers-of-digitville](https://github.com/balramrawatx/DSA/tree/master/3289-the-two-sneaky-numbers-of-digitville) |
 | [3300-minimum-element-after-replacement-with-digit-sum](https://github.com/balramrawatx/DSA/tree/master/3300-minimum-element-after-replacement-with-digit-sum) |
+| [3467-transform-array-by-parity](https://github.com/balramrawatx/DSA/tree/master/3467-transform-array-by-parity) |
 ## Math
 |  |
 | ------- |
@@ -81,11 +82,13 @@
 | ------- |
 | [0015-3sum](https://github.com/balramrawatx/DSA/tree/master/0015-3sum) |
 | [0169-majority-element](https://github.com/balramrawatx/DSA/tree/master/0169-majority-element) |
+| [3467-transform-array-by-parity](https://github.com/balramrawatx/DSA/tree/master/3467-transform-array-by-parity) |
 ## Counting
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/balramrawatx/DSA/tree/master/0169-majority-element) |
 | [1512-number-of-good-pairs](https://github.com/balramrawatx/DSA/tree/master/1512-number-of-good-pairs) |
+| [3467-transform-array-by-parity](https://github.com/balramrawatx/DSA/tree/master/3467-transform-array-by-parity) |
 ## Boyer–Moore Majority Vote Algorithm
 |  |
 | ------- |
