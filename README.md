@@ -29,6 +29,7 @@
 | [1512-number-of-good-pairs](https://github.com/balramrawatx/DSA/tree/master/1512-number-of-good-pairs) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/balramrawatx/DSA/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [2652-sum-multiples](https://github.com/balramrawatx/DSA/tree/master/2652-sum-multiples) |
+| [3280-convert-date-to-binary](https://github.com/balramrawatx/DSA/tree/master/3280-convert-date-to-binary) |
 | [3289-the-two-sneaky-numbers-of-digitville](https://github.com/balramrawatx/DSA/tree/master/3289-the-two-sneaky-numbers-of-digitville) |
 | [3300-minimum-element-after-replacement-with-digit-sum](https://github.com/balramrawatx/DSA/tree/master/3300-minimum-element-after-replacement-with-digit-sum) |
 | [3658-gcd-of-odd-and-even-sums](https://github.com/balramrawatx/DSA/tree/master/3658-gcd-of-odd-and-even-sums) |
@@ -55,6 +56,7 @@
 | [1844-replace-all-digits-with-characters](https://github.com/balramrawatx/DSA/tree/master/1844-replace-all-digits-with-characters) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/balramrawatx/DSA/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2942-find-words-containing-character](https://github.com/balramrawatx/DSA/tree/master/2942-find-words-containing-character) |
+| [3280-convert-date-to-binary](https://github.com/balramrawatx/DSA/tree/master/3280-convert-date-to-binary) |
 | [3794-reverse-string-prefix](https://github.com/balramrawatx/DSA/tree/master/3794-reverse-string-prefix) |
 ## Simulation
 |  |
