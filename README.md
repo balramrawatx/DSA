@@ -55,6 +55,7 @@
 | [1844-replace-all-digits-with-characters](https://github.com/balramrawatx/DSA/tree/master/1844-replace-all-digits-with-characters) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/balramrawatx/DSA/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2942-find-words-containing-character](https://github.com/balramrawatx/DSA/tree/master/2942-find-words-containing-character) |
+| [3794-reverse-string-prefix](https://github.com/balramrawatx/DSA/tree/master/3794-reverse-string-prefix) |
 ## Simulation
 |  |
 | ------- |
@@ -66,6 +67,7 @@
 | [0125-valid-palindrome](https://github.com/balramrawatx/DSA/tree/master/0125-valid-palindrome) |
 | [0189-rotate-array](https://github.com/balramrawatx/DSA/tree/master/0189-rotate-array) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/balramrawatx/DSA/tree/master/1961-check-if-string-is-a-prefix-of-array) |
+| [3794-reverse-string-prefix](https://github.com/balramrawatx/DSA/tree/master/3794-reverse-string-prefix) |
 ## Hash Table
 |  |
 | ------- |
