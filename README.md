@@ -21,6 +21,7 @@
 | [3289-the-two-sneaky-numbers-of-digitville](https://github.com/balramrawatx/DSA/tree/master/3289-the-two-sneaky-numbers-of-digitville) |
 | [3300-minimum-element-after-replacement-with-digit-sum](https://github.com/balramrawatx/DSA/tree/master/3300-minimum-element-after-replacement-with-digit-sum) |
 | [3467-transform-array-by-parity](https://github.com/balramrawatx/DSA/tree/master/3467-transform-array-by-parity) |
+| [3842-toggle-light-bulbs](https://github.com/balramrawatx/DSA/tree/master/3842-toggle-light-bulbs) |
 ## Math
 |  |
 | ------- |
@@ -63,6 +64,7 @@
 |  |
 | ------- |
 | [0415-add-strings](https://github.com/balramrawatx/DSA/tree/master/0415-add-strings) |
+| [3842-toggle-light-bulbs](https://github.com/balramrawatx/DSA/tree/master/3842-toggle-light-bulbs) |
 ## Two Pointers
 |  |
 | ------- |
@@ -78,6 +80,7 @@
 | [0771-jewels-and-stones](https://github.com/balramrawatx/DSA/tree/master/0771-jewels-and-stones) |
 | [1512-number-of-good-pairs](https://github.com/balramrawatx/DSA/tree/master/1512-number-of-good-pairs) |
 | [3289-the-two-sneaky-numbers-of-digitville](https://github.com/balramrawatx/DSA/tree/master/3289-the-two-sneaky-numbers-of-digitville) |
+| [3842-toggle-light-bulbs](https://github.com/balramrawatx/DSA/tree/master/3842-toggle-light-bulbs) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -88,6 +91,7 @@
 | [0015-3sum](https://github.com/balramrawatx/DSA/tree/master/0015-3sum) |
 | [0169-majority-element](https://github.com/balramrawatx/DSA/tree/master/0169-majority-element) |
 | [3467-transform-array-by-parity](https://github.com/balramrawatx/DSA/tree/master/3467-transform-array-by-parity) |
+| [3842-toggle-light-bulbs](https://github.com/balramrawatx/DSA/tree/master/3842-toggle-light-bulbs) |
 ## Counting
 |  |
 | ------- |
