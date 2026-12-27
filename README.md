@@ -127,4 +127,12 @@
 |  |
 | ------- |
 | [1689-partitioning-into-minimum-number-of-deci-binary-numbers](https://github.com/balramrawatx/DSA/tree/master/1689-partitioning-into-minimum-number-of-deci-binary-numbers) |
+## Linked List
+|  |
+| ------- |
+| [0206-reverse-linked-list](https://github.com/balramrawatx/DSA/tree/master/0206-reverse-linked-list) |
+## Recursion
+|  |
+| ------- |
+| [0206-reverse-linked-list](https://github.com/balramrawatx/DSA/tree/master/0206-reverse-linked-list) |
 <!---LeetCode Topics End-->
