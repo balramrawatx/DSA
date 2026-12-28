@@ -16,6 +16,7 @@
 | [0704-binary-search](https://github.com/balramrawatx/DSA/tree/master/0704-binary-search) |
 | [1431-kids-with-the-greatest-number-of-candies](https://github.com/balramrawatx/DSA/tree/master/1431-kids-with-the-greatest-number-of-candies) |
 | [1512-number-of-good-pairs](https://github.com/balramrawatx/DSA/tree/master/1512-number-of-good-pairs) |
+| [1539-kth-missing-positive-number](https://github.com/balramrawatx/DSA/tree/master/1539-kth-missing-positive-number) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/balramrawatx/DSA/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/balramrawatx/DSA/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [2104-sum-of-subarray-ranges](https://github.com/balramrawatx/DSA/tree/master/2104-sum-of-subarray-ranges) |
@@ -113,6 +114,7 @@
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/balramrawatx/DSA/tree/master/0081-search-in-rotated-sorted-array-ii) |
 | [0540-single-element-in-a-sorted-array](https://github.com/balramrawatx/DSA/tree/master/0540-single-element-in-a-sorted-array) |
 | [0704-binary-search](https://github.com/balramrawatx/DSA/tree/master/0704-binary-search) |
+| [1539-kth-missing-positive-number](https://github.com/balramrawatx/DSA/tree/master/1539-kth-missing-positive-number) |
 ## Stack
 |  |
 | ------- |
