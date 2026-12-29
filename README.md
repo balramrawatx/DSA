@@ -14,6 +14,7 @@
 | [0189-rotate-array](https://github.com/balramrawatx/DSA/tree/master/0189-rotate-array) |
 | [0540-single-element-in-a-sorted-array](https://github.com/balramrawatx/DSA/tree/master/0540-single-element-in-a-sorted-array) |
 | [0704-binary-search](https://github.com/balramrawatx/DSA/tree/master/0704-binary-search) |
+| [1011-capacity-to-ship-packages-within-d-days](https://github.com/balramrawatx/DSA/tree/master/1011-capacity-to-ship-packages-within-d-days) |
 | [1431-kids-with-the-greatest-number-of-candies](https://github.com/balramrawatx/DSA/tree/master/1431-kids-with-the-greatest-number-of-candies) |
 | [1512-number-of-good-pairs](https://github.com/balramrawatx/DSA/tree/master/1512-number-of-good-pairs) |
 | [1539-kth-missing-positive-number](https://github.com/balramrawatx/DSA/tree/master/1539-kth-missing-positive-number) |
@@ -117,6 +118,7 @@
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/balramrawatx/DSA/tree/master/0081-search-in-rotated-sorted-array-ii) |
 | [0540-single-element-in-a-sorted-array](https://github.com/balramrawatx/DSA/tree/master/0540-single-element-in-a-sorted-array) |
 | [0704-binary-search](https://github.com/balramrawatx/DSA/tree/master/0704-binary-search) |
+| [1011-capacity-to-ship-packages-within-d-days](https://github.com/balramrawatx/DSA/tree/master/1011-capacity-to-ship-packages-within-d-days) |
 | [1539-kth-missing-positive-number](https://github.com/balramrawatx/DSA/tree/master/1539-kth-missing-positive-number) |
 | [2300-successful-pairs-of-spells-and-potions](https://github.com/balramrawatx/DSA/tree/master/2300-successful-pairs-of-spells-and-potions) |
 ## Stack
