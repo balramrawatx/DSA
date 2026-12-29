@@ -20,6 +20,7 @@
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/balramrawatx/DSA/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/balramrawatx/DSA/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [2104-sum-of-subarray-ranges](https://github.com/balramrawatx/DSA/tree/master/2104-sum-of-subarray-ranges) |
+| [2300-successful-pairs-of-spells-and-potions](https://github.com/balramrawatx/DSA/tree/master/2300-successful-pairs-of-spells-and-potions) |
 | [2942-find-words-containing-character](https://github.com/balramrawatx/DSA/tree/master/2942-find-words-containing-character) |
 | [3289-the-two-sneaky-numbers-of-digitville](https://github.com/balramrawatx/DSA/tree/master/3289-the-two-sneaky-numbers-of-digitville) |
 | [3300-minimum-element-after-replacement-with-digit-sum](https://github.com/balramrawatx/DSA/tree/master/3300-minimum-element-after-replacement-with-digit-sum) |
@@ -75,6 +76,7 @@
 | [0125-valid-palindrome](https://github.com/balramrawatx/DSA/tree/master/0125-valid-palindrome) |
 | [0189-rotate-array](https://github.com/balramrawatx/DSA/tree/master/0189-rotate-array) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/balramrawatx/DSA/tree/master/1961-check-if-string-is-a-prefix-of-array) |
+| [2300-successful-pairs-of-spells-and-potions](https://github.com/balramrawatx/DSA/tree/master/2300-successful-pairs-of-spells-and-potions) |
 | [3794-reverse-string-prefix](https://github.com/balramrawatx/DSA/tree/master/3794-reverse-string-prefix) |
 ## Hash Table
 |  |
@@ -93,6 +95,7 @@
 | ------- |
 | [0015-3sum](https://github.com/balramrawatx/DSA/tree/master/0015-3sum) |
 | [0169-majority-element](https://github.com/balramrawatx/DSA/tree/master/0169-majority-element) |
+| [2300-successful-pairs-of-spells-and-potions](https://github.com/balramrawatx/DSA/tree/master/2300-successful-pairs-of-spells-and-potions) |
 | [3467-transform-array-by-parity](https://github.com/balramrawatx/DSA/tree/master/3467-transform-array-by-parity) |
 | [3842-toggle-light-bulbs](https://github.com/balramrawatx/DSA/tree/master/3842-toggle-light-bulbs) |
 ## Counting
@@ -115,6 +118,7 @@
 | [0540-single-element-in-a-sorted-array](https://github.com/balramrawatx/DSA/tree/master/0540-single-element-in-a-sorted-array) |
 | [0704-binary-search](https://github.com/balramrawatx/DSA/tree/master/0704-binary-search) |
 | [1539-kth-missing-positive-number](https://github.com/balramrawatx/DSA/tree/master/1539-kth-missing-positive-number) |
+| [2300-successful-pairs-of-spells-and-potions](https://github.com/balramrawatx/DSA/tree/master/2300-successful-pairs-of-spells-and-potions) |
 ## Stack
 |  |
 | ------- |
