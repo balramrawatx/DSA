@@ -23,6 +23,7 @@
 | [2053-kth-distinct-string-in-an-array](https://github.com/balramrawatx/DSA/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2104-sum-of-subarray-ranges](https://github.com/balramrawatx/DSA/tree/master/2104-sum-of-subarray-ranges) |
 | [2300-successful-pairs-of-spells-and-potions](https://github.com/balramrawatx/DSA/tree/master/2300-successful-pairs-of-spells-and-potions) |
+| [2574-left-and-right-sum-differences](https://github.com/balramrawatx/DSA/tree/master/2574-left-and-right-sum-differences) |
 | [2942-find-words-containing-character](https://github.com/balramrawatx/DSA/tree/master/2942-find-words-containing-character) |
 | [3289-the-two-sneaky-numbers-of-digitville](https://github.com/balramrawatx/DSA/tree/master/3289-the-two-sneaky-numbers-of-digitville) |
 | [3300-minimum-element-after-replacement-with-digit-sum](https://github.com/balramrawatx/DSA/tree/master/3300-minimum-element-after-replacement-with-digit-sum) |
@@ -149,4 +150,8 @@
 |  |
 | ------- |
 | [0206-reverse-linked-list](https://github.com/balramrawatx/DSA/tree/master/0206-reverse-linked-list) |
+## Prefix Sum
+|  |
+| ------- |
+| [2574-left-and-right-sum-differences](https://github.com/balramrawatx/DSA/tree/master/2574-left-and-right-sum-differences) |
 <!---LeetCode Topics End-->
