@@ -13,6 +13,7 @@
 | [0169-majority-element](https://github.com/balramrawatx/DSA/tree/master/0169-majority-element) |
 | [0189-rotate-array](https://github.com/balramrawatx/DSA/tree/master/0189-rotate-array) |
 | [0217-contains-duplicate](https://github.com/balramrawatx/DSA/tree/master/0217-contains-duplicate) |
+| [0455-assign-cookies](https://github.com/balramrawatx/DSA/tree/master/0455-assign-cookies) |
 | [0540-single-element-in-a-sorted-array](https://github.com/balramrawatx/DSA/tree/master/0540-single-element-in-a-sorted-array) |
 | [0704-binary-search](https://github.com/balramrawatx/DSA/tree/master/0704-binary-search) |
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/balramrawatx/DSA/tree/master/1011-capacity-to-ship-packages-within-d-days) |
@@ -83,6 +84,7 @@
 | [0125-valid-palindrome](https://github.com/balramrawatx/DSA/tree/master/0125-valid-palindrome) |
 | [0189-rotate-array](https://github.com/balramrawatx/DSA/tree/master/0189-rotate-array) |
 | [0392-is-subsequence](https://github.com/balramrawatx/DSA/tree/master/0392-is-subsequence) |
+| [0455-assign-cookies](https://github.com/balramrawatx/DSA/tree/master/0455-assign-cookies) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/balramrawatx/DSA/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2300-successful-pairs-of-spells-and-potions](https://github.com/balramrawatx/DSA/tree/master/2300-successful-pairs-of-spells-and-potions) |
 | [3794-reverse-string-prefix](https://github.com/balramrawatx/DSA/tree/master/3794-reverse-string-prefix) |
@@ -106,6 +108,7 @@
 | [0015-3sum](https://github.com/balramrawatx/DSA/tree/master/0015-3sum) |
 | [0169-majority-element](https://github.com/balramrawatx/DSA/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/balramrawatx/DSA/tree/master/0217-contains-duplicate) |
+| [0455-assign-cookies](https://github.com/balramrawatx/DSA/tree/master/0455-assign-cookies) |
 | [2300-successful-pairs-of-spells-and-potions](https://github.com/balramrawatx/DSA/tree/master/2300-successful-pairs-of-spells-and-potions) |
 | [3467-transform-array-by-parity](https://github.com/balramrawatx/DSA/tree/master/3467-transform-array-by-parity) |
 | [3842-toggle-light-bulbs](https://github.com/balramrawatx/DSA/tree/master/3842-toggle-light-bulbs) |
@@ -147,6 +150,7 @@
 ## Greedy
 |  |
 | ------- |
+| [0455-assign-cookies](https://github.com/balramrawatx/DSA/tree/master/0455-assign-cookies) |
 | [1689-partitioning-into-minimum-number-of-deci-binary-numbers](https://github.com/balramrawatx/DSA/tree/master/1689-partitioning-into-minimum-number-of-deci-binary-numbers) |
 ## Linked List
 |  |
@@ -165,4 +169,8 @@
 |  |
 | ------- |
 | [0392-is-subsequence](https://github.com/balramrawatx/DSA/tree/master/0392-is-subsequence) |
+## Quicksort
+|  |
+| ------- |
+| [0455-assign-cookies](https://github.com/balramrawatx/DSA/tree/master/0455-assign-cookies) |
 <!---LeetCode Topics End-->
