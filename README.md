@@ -59,6 +59,7 @@
 |  |
 | ------- |
 | [0125-valid-palindrome](https://github.com/balramrawatx/DSA/tree/master/0125-valid-palindrome) |
+| [0392-is-subsequence](https://github.com/balramrawatx/DSA/tree/master/0392-is-subsequence) |
 | [0415-add-strings](https://github.com/balramrawatx/DSA/tree/master/0415-add-strings) |
 | [0771-jewels-and-stones](https://github.com/balramrawatx/DSA/tree/master/0771-jewels-and-stones) |
 | [1689-partitioning-into-minimum-number-of-deci-binary-numbers](https://github.com/balramrawatx/DSA/tree/master/1689-partitioning-into-minimum-number-of-deci-binary-numbers) |
@@ -79,6 +80,7 @@
 | [0015-3sum](https://github.com/balramrawatx/DSA/tree/master/0015-3sum) |
 | [0125-valid-palindrome](https://github.com/balramrawatx/DSA/tree/master/0125-valid-palindrome) |
 | [0189-rotate-array](https://github.com/balramrawatx/DSA/tree/master/0189-rotate-array) |
+| [0392-is-subsequence](https://github.com/balramrawatx/DSA/tree/master/0392-is-subsequence) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/balramrawatx/DSA/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2300-successful-pairs-of-spells-and-potions](https://github.com/balramrawatx/DSA/tree/master/2300-successful-pairs-of-spells-and-potions) |
 | [3794-reverse-string-prefix](https://github.com/balramrawatx/DSA/tree/master/3794-reverse-string-prefix) |
@@ -154,4 +156,8 @@
 |  |
 | ------- |
 | [2574-left-and-right-sum-differences](https://github.com/balramrawatx/DSA/tree/master/2574-left-and-right-sum-differences) |
+## Dynamic Programming
+|  |
+| ------- |
+| [0392-is-subsequence](https://github.com/balramrawatx/DSA/tree/master/0392-is-subsequence) |
 <!---LeetCode Topics End-->
