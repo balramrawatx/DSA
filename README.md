@@ -66,6 +66,7 @@
 | [0415-add-strings](https://github.com/balramrawatx/DSA/tree/master/0415-add-strings) |
 | [0771-jewels-and-stones](https://github.com/balramrawatx/DSA/tree/master/0771-jewels-and-stones) |
 | [1689-partitioning-into-minimum-number-of-deci-binary-numbers](https://github.com/balramrawatx/DSA/tree/master/1689-partitioning-into-minimum-number-of-deci-binary-numbers) |
+| [1796-second-largest-digit-in-a-string](https://github.com/balramrawatx/DSA/tree/master/1796-second-largest-digit-in-a-string) |
 | [1844-replace-all-digits-with-characters](https://github.com/balramrawatx/DSA/tree/master/1844-replace-all-digits-with-characters) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/balramrawatx/DSA/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/balramrawatx/DSA/tree/master/2053-kth-distinct-string-in-an-array) |
@@ -97,6 +98,7 @@
 | [0217-contains-duplicate](https://github.com/balramrawatx/DSA/tree/master/0217-contains-duplicate) |
 | [0771-jewels-and-stones](https://github.com/balramrawatx/DSA/tree/master/0771-jewels-and-stones) |
 | [1512-number-of-good-pairs](https://github.com/balramrawatx/DSA/tree/master/1512-number-of-good-pairs) |
+| [1796-second-largest-digit-in-a-string](https://github.com/balramrawatx/DSA/tree/master/1796-second-largest-digit-in-a-string) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/balramrawatx/DSA/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3289-the-two-sneaky-numbers-of-digitville](https://github.com/balramrawatx/DSA/tree/master/3289-the-two-sneaky-numbers-of-digitville) |
 | [3842-toggle-light-bulbs](https://github.com/balramrawatx/DSA/tree/master/3842-toggle-light-bulbs) |
